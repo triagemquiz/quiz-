@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Resultado</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+<h2>Resultado da Triagem</h2>
+<p id="res"></p>
+
+<p class="subtitle">
+Este resultado é apenas informativo e educativo.
+Para qualquer suspeita ou preocupação, procure um profissional habilitado.
+</p>
+</div>
+
+<script>
+const score = parseInt(localStorage.getItem("scoreQuiz") || 0);
+let texto = "";
+
+if (score <= 40) {
+  texto = "Perfil com poucos sinais observáveis no momento.";
+} else if (score <= 80) {
+  texto = "Perfil com sinais moderados que merecem atenção.";
+} else {
+  texto = "Perfil com sinais elevados. Recomenda-se acompanhamento profissional.";
+}
+
+document.getElementById("res").innerText = texto;
+</script>
+</body>
+</html>

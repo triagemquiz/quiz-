@@ -1,0 +1,66 @@
+
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: linear-gradient(135deg, #e6f0ff, #f9fbff);
+  margin: 0;
+  padding: 0;
+}
+.container {
+  max-width: 900px;
+  margin: 40px auto;
+  background: #ffffff;
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 25px 60px rgba(0,0,0,0.12);
+}
+h1, h2 {
+  color: #1c2b5a;
+}
+.subtitle {
+  color: #4a5d8a;
+  font-size: 16px;
+}
+.notice {
+  background: #eef3ff;
+  border-left: 6px solid #4c6ef5;
+  padding: 18px;
+  margin: 25px 0;
+  border-radius: 10px;
+}
+.question {
+  margin-bottom: 28px;
+}
+.question p {
+  font-weight: 600;
+}
+label {
+  display: block;
+  margin: 6px 0;
+  cursor: pointer;
+}
+.btn {
+  background: linear-gradient(90deg, #4c6ef5, #5f3dc4);
+  color: white;
+  border: none;
+  padding: 16px 32px;
+  border-radius: 12px;
+  font-size: 17px;
+  cursor: pointer;
+}
+.btn:hover {
+  opacity: 0.92;
+}
+.terms {
+  margin-top: 20px;
+  font-size: 14px;
+}
+.lock {
+  background: #fff4f4;
+  border-left: 6px solid #ff6b6b;
+  padding: 18px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+input[type="file"] {
+  margin: 15px 0;
+}

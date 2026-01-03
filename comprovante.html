@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Enviar Comprovante</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+<h2>Envio de Comprovante</h2>
+
+<p>
+Anexe o comprovante de pagamento Pix para prosseguir.
+</p>
+
+<input type="file" id="file">
+
+<br><br>
+<button class="btn" onclick="liberar()">Enviar comprovante e acessar resultado</button>
+
+<script>
+function liberar() {
+  const f = document.getElementById("file").value;
+  if (!f) {
+    alert("Por favor, anexe o comprovante.");
+    return;
+  }
+  location.href = "resultado.html";
+}
+</script>
+</body>
+</html>

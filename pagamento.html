@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Desbloquear Resultado</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+<h2>Resultado Bloqueado</h2>
+
+<div class="lock">
+Para acessar a análise completa e personalizada, é necessário realizar
+o pagamento único para liberação do conteúdo.
+</div>
+
+<p><strong>Valor: R$ 9,99</strong></p>
+<p>Chave Pix: <strong>6ba7cdbb-3471-42d3-8cd7-9862027b6503</strong></p>
+
+<div class="terms">
+<label>
+<input type="checkbox" id="termos">
+Declaro que li e concordo que este material é educativo,
+não substitui consulta médica e não possui finalidade diagnóstica.
+</label>
+</div>
+
+<br>
+<button class="btn" onclick="acessar()">Já paguei, acessar resultado</button>
+
+<script>
+function acessar() {
+  if (!document.getElementById("termos").checked) {
+    alert("Você precisa aceitar os termos.");
+    return;
+  }
+  location.href = "comprovante.html";
+}
+</script>
+</body>
+</html>
